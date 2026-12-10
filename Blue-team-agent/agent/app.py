@@ -5,7 +5,7 @@ def fazer_login(usuario, senha):
     conexao = sqlite3.connect('banco_de_dados.db')
     cursor = conexao.cursor()
 
-    query = f"SELECT * FROM usuarios WHERE usuario='{usuario}' AND senha='{senha}'"
+    query = f"SELECT * FROM usuarios WHERE username='{usuario}' AND senha='{senha}'"
 
     # Consultar o banco de dados para verificar as credenciais do usuário
     cursor.execute(query)
