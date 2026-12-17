@@ -25,6 +25,10 @@ Risco é a combinação entre:
 
  Garantir que sistemas continuem funcionando.
 
+ ### Integridade
+
+ Garantia de que o sistema permaneça integro e sem alterações dos dados importantes. 
+
  ### Boas práticas
 
  - Manter sistemas atualizados;
